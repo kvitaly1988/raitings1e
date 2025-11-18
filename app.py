@@ -8,7 +8,7 @@ st.set_page_config(page_title="Оценки — личный кабинет", pa
 # === Конфигурация ===
 # Впишите публичную ссылку Яндекс.Диска на файл с баллами (Excel).
 # Оставьте пустым, чтобы читать локальный файл data/Students.xlsx.
-STUDENTS_PUBLIC_URL = "https://disk.yandex.ru/i/UuZH50lxCEKh-g"  # например: https://disk.yandex.ru/d/XXXXXXXXXXX
+STUDENTS_PUBLIC_URL = "https://disk.yandex.ru/i/ZYHZLgw2SXN8EQ"  # например: https://disk.yandex.ru/d/XXXXXXXXXXX
 
 # Пути по умолчанию (локально)
 DATA_DIR = Path(__file__).parent / "data"
